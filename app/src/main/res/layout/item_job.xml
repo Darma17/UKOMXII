@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="6dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp"
+    app:cardBackgroundColor="@color/white">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/white"
+            android:padding="6dp">
+
+            <!-- Company Image -->
+            <ImageView
+                android:id="@+id/imgCompany"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:src="@drawable/ic_company"
+                android:scaleType="centerCrop"
+                android:background="@color/white"
+                android:contentDescription="@string/app_name" />
+
+            <!-- Content -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="6dp"
+                android:minHeight="150dp">
+
+                <!-- Job Title (PAKSA 2 BARIS) -->
+                <TextView
+                    android:id="@+id/tvJobTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Android Developer"
+                    android:textStyle="bold"
+                    android:textSize="15sp"
+                    android:textColor="@color/textPrimary"
+                    android:minLines="2"
+                    android:maxLines="2"
+                    android:ellipsize="end" />
+
+                <!-- Company Name -->
+                <TextView
+                    android:id="@+id/tvCompany"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="PT Gawean Jaya"
+                    android:textSize="12sp"
+                    android:textColor="@color/hintColor"
+                    android:minLines="1"
+                    android:maxLines="1"
+                    android:ellipsize="end" />
+
+                <!-- Type (Location) -->
+                <TextView
+                    android:id="@+id/tvType"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Onsite (Jakarta)"
+                    android:textSize="11sp"
+                    android:textColor="@color/green_600"
+                    android:minLines="1"
+                    android:maxLines="1"
+                    android:ellipsize="end" />
+
+                <!-- Salary -->
+                <TextView
+                    android:id="@+id/tvSalary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Rp 12.000.000 / Bulan"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/textPrimary"
+                    android:minLines="1"
+                    android:maxLines="1"
+                    android:ellipsize="end" />
+
+                <!-- Apply Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnApply"
+                    android:layout_width="match_parent"
+                    android:layout_height="36dp"
+                    android:layout_marginTop="10dp"
+                    android:text="@string/apply_now"
+                    android:textSize="11sp"
+                    app:cornerRadius="8dp"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Favorite Icon (top right) -->
+        <ImageButton
+            android:id="@+id/btnSave"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_gravity="top|end"
+            android:layout_margin="8dp"
+            android:background="@drawable/bg_favorite_button"
+            android:src="@drawable/ic_save"
+            android:padding="8dp"
+            android:contentDescription="@string/btn_save"
+            android:scaleType="centerInside" />
+
+    </FrameLayout>
+
+</com.google.android.material.card.MaterialCardView>

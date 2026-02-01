@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="16dp"
+    android:layout_marginTop="0dp"
+    android:layout_marginLeft="2dp"
+    android:layout_marginRight="2dp"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="4dp">
+
+    <!-- Use FrameLayout so we can overlay small action icons at top-right -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/tvJobTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/job_sample_title"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#222"/>
+
+            <TextView
+                android:id="@+id/tvJobType"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/job_type_remote"
+                android:textSize="14sp"
+                android:textColor="#1976D2"
+                android:layout_marginTop="2dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="4dp">
+                <ImageView
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:src="@android:drawable/ic_menu_mylocation"
+                    app:tint="#666"
+                    android:contentDescription="@string/content_desc_location"/>
+                <TextView
+                    android:id="@+id/tvJobLocation"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/sample_location"
+                    android:textSize="14sp"
+                    android:textColor="#666"
+                    android:layout_marginStart="4dp"/>
+                <ImageView
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:src="@android:drawable/ic_menu_info_details"
+                    app:tint="#1976D2"
+                    android:layout_marginStart="16dp"
+                    android:contentDescription="@string/content_desc_salary"/>
+                <TextView
+                    android:id="@+id/tvJobSalary"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/sample_salary"
+                    android:textSize="14sp"
+                    android:textColor="#1976D2"
+                    android:layout_marginStart="4dp"/>
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E0E0E0"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="8dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <TextView
+                        android:id="@+id/tvLowongan"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/format_vacancies"
+                        android:textSize="14sp"
+                        android:textColor="#666"/>
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="24dp"/>
+                    <TextView
+                        android:id="@+id/tvApplicantCount"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/format_applicants"
+                        android:textSize="14sp"
+                        android:textColor="#666"/>
+                </LinearLayout>
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_weight="1"/>
+
+                <!-- Right side: buttons and the new "Melihat Pekerja" button stacked -->
+                <LinearLayout
+                    android:id="@+id/layoutButtonsGroup"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center_vertical">
+
+                    <!-- Top row: existing two buttons -->
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <Button
+                            android:id="@+id/btnViewApplicants"
+                            android:layout_width="wrap_content"
+                            android:layout_height="36dp"
+                            android:text="@string/action_view_applicants"
+                            android:textSize="12sp"
+                            android:textColor="#1976D2"
+                            android:backgroundTint="#E3F2FD"
+                            android:paddingLeft="12dp"
+                            android:paddingRight="12dp"
+                            android:textAllCaps="false"
+                            android:layout_marginEnd="8dp"/>
+                        <Button
+                            android:id="@+id/btnViewDetails"
+                            android:layout_width="wrap_content"
+                            android:layout_height="36dp"
+                            android:text="@string/action_view_details"
+                            android:textSize="12sp"
+                            android:textColor="#1976D2"
+                            android:backgroundTint="#E3F2FD"
+                            android:paddingLeft="12dp"
+                            android:paddingRight="12dp"
+                            android:textAllCaps="false"/>
+                    </LinearLayout>
+
+                    <!-- New button that spans the width of the two buttons above -->
+                    <Button
+                        android:id="@+id/btnViewWorkers"
+                        android:layout_width="match_parent"
+                        android:layout_height="36dp"
+                        android:text="@string/action_view_workers"
+                        android:textSize="12sp"
+                        android:textColor="#1976D2"
+                        android:backgroundTint="#E3F2FD"
+                        android:paddingLeft="12dp"
+                        android:paddingRight="12dp"
+                        android:textAllCaps="false"
+                        android:layout_marginTop="6dp"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Overlay small edit/delete icons at top-right corner -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_gravity="end|top"
+            android:padding="8dp">
+
+            <ImageView
+                android:id="@+id/ivEdit"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@android:drawable/ic_menu_edit"
+                app:tint="#000000"
+                android:contentDescription="@string/action_edit"
+                android:padding="2dp"/>
+
+            <ImageView
+                android:id="@+id/ivDelete"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@android:drawable/ic_menu_delete"
+                app:tint="#000000"
+                android:contentDescription="@string/action_delete"
+                android:padding="2dp"
+                android:layout_marginStart="8dp"/>
+
+        </LinearLayout>
+
+    </FrameLayout>
+
+</androidx.cardview.widget.CardView>

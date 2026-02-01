@@ -1,0 +1,33 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.Gawean" parent="Theme.Material3.DayNight">
+        <!-- App base: green -->
+        <item name="colorPrimary">@color/green_600</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorSecondary">@color/green_500</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Material 3 surfaces (keep clean white) -->
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/textPrimary</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/green_600</item>
+
+        <!-- Optional: bottom nav default active indicator color (can be overridden per-view) -->
+        <item name="colorSecondaryContainer">@color/green_soft</item>
+
+        <!-- Text Appearances for Material Components compatibility -->
+        <item name="textAppearanceSubtitle1">@style/TextAppearance.Material3.BodyLarge</item>
+        <item name="textAppearanceSubtitle2">@style/TextAppearance.Material3.BodyMedium</item>
+        <item name="textAppearanceCaption">@style/TextAppearance.Material3.BodySmall</item>
+        <item name="textAppearanceOverline">@style/TextAppearance.Material3.LabelSmall</item>
+    </style>
+
+    <!-- Rounded corner image style for ShapeableImageView -->
+    <style name="RoundedCornerImage" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+</resources>

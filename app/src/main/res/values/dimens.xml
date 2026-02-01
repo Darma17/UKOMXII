@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="logo_item_size">44dp</dimen>
+    <dimen name="logo_item_spacing">12dp</dimen>
+
+    <!-- Sertifikat Fields -->
+    <dimen name="sertifikat_field_width">80dp</dimen>
+    <dimen name="sertifikat_field_height">60dp</dimen>
+    <dimen name="sertifikat_field_margin">8dp</dimen>
+    <dimen name="placeholder_icon_size">24dp</dimen>
+    <dimen name="delete_button_size">20dp</dimen>
+    <dimen name="main_sertifikat_width">100dp</dimen>
+    <dimen name="main_sertifikat_height">80dp</dimen>
+    <dimen name="card_corner_radius">8dp</dimen>
+</resources>
+

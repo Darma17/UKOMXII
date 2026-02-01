@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="filter_type_items">
+        <item>Semua</item>
+        <item>Remote</item>
+        <item>Onsite</item>
+    </string-array>
+
+    <string-array name="filter_location_items">
+        <item>Semua</item>
+        <item>Jakarta Selatan</item>
+        <item>Bandung</item>
+    </string-array>
+</resources>
+

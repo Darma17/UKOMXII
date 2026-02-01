@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="8dp"
+    android:id="@+id/cardApplicant"
+    app:cardElevation="4dp"
+    android:background="#FFFFFF"
+    android:clickable="true"
+    android:focusable="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp"
+        android:descendantFocusability="blocksDescendants"
+        android:background="?android:attr/selectableItemBackground"> <!-- ripple + prevent children from stealing focus so item click works -->
+
+        <!-- Profile Image -->
+        <ImageView
+            android:id="@+id/imgApplicantProfile"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_gravity="center"
+            android:layout_marginBottom="8dp"
+            android:src="@drawable/ic_profile"
+            android:scaleType="centerCrop"
+            android:background="@drawable/bg_profile_image_wrapper"
+            android:focusable="false"
+            android:focusableInTouchMode="false" />
+
+        <!-- Name -->
+        <TextView
+            android:id="@+id/tvApplicantName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="Nama Pelamar"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#333"
+            android:layout_marginBottom="4dp"
+            android:focusable="false"
+            android:focusableInTouchMode="false" />
+
+        <!-- Email -->
+        <TextView
+            android:id="@+id/tvApplicantEmail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="email@example.com"
+            android:textSize="12sp"
+            android:textColor="#666"
+            android:layout_marginBottom="2dp"
+            android:focusable="false"
+            android:focusableInTouchMode="false" />
+
+        <!-- Phone -->
+        <TextView
+            android:id="@+id/tvApplicantPhone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="08123456789"
+            android:textSize="12sp"
+            android:textColor="#666"
+            android:layout_marginBottom="8dp"
+            android:focusable="false"
+            android:focusableInTouchMode="false" />
+
+        <!-- Address (added) -->
+        <TextView
+            android:id="@+id/tvApplicantAddress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="Alamat belum tersedia"
+            android:textSize="12sp"
+            android:textColor="#666"
+            android:layout_marginBottom="8dp"
+            android:focusable="false"
+            android:focusableInTouchMode="false" />
+
+        <!-- Status -->
+        <TextView
+            android:id="@+id/tvApplicantStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="Status: Pending"
+            android:textSize="12sp"
+            android:textColor="#1ABC9C"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp"
+            android:focusable="false"
+            android:focusableInTouchMode="false" />
+
+        <!-- Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <!-- Process button wrapped in FrameLayout to allow showing spinner on top -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="36dp"
+                android:layout_marginBottom="8dp">
+
+                <Button
+                    android:id="@+id/btnProcess"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:text="Proses"
+                    android:textSize="12sp"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#1ABC9C"
+                    android:textAllCaps="false"
+                    android:focusable="false"
+                    android:focusableInTouchMode="false" />
+
+                <ProgressBar
+                    android:id="@+id/pbProcess"
+                    style="?android:attr/progressBarStyleSmall"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="center"
+                    android:visibility="gone"
+                    android:indeterminate="true" />
+
+            </FrameLayout>
+
+            <!-- Reject button wrapped similarly -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="36dp">
+
+                <Button
+                    android:id="@+id/btnReject"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:text="Tolak"
+                    android:textSize="12sp"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#E74C3C"
+                    android:textAllCaps="false"
+                    android:focusable="false"
+                    android:focusableInTouchMode="false" />
+
+                <ProgressBar
+                    android:id="@+id/pbReject"
+                    style="?android:attr/progressBarStyleSmall"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="center"
+                    android:visibility="gone"
+                    android:indeterminate="true" />
+
+            </FrameLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

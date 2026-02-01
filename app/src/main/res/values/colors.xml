@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base colors -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Green base palette -->
+    <color name="green_600">#2E7D32</color>
+    <color name="green_500">#388E3C</color>
+
+    <!-- Soft green for selected background (active indicator) -->
+    <color name="green_soft">#D9F4E2</color>
+
+    <!-- Bottom nav colors -->
+    <color name="bottomnav_icon_unselected">#9CA3AF</color> <!-- reuse hintColor tone -->
+    <color name="bottomnav_icon_selected">@color/green_600</color>
+    <color name="bottomnav_text_unselected">#9CA3AF</color>
+    <color name="bottomnav_text_selected">@color/green_600</color>
+
+    <!-- Primary and text colors -->
+    <color name="primary">#2E7D32</color> <!-- hijau profesional -->
+    <color name="textPrimary">#1F2937</color>
+    <color name="hintColor">#9CA3AF</color>
+    <color name="borderColor">#E5E7EB</color>
+
+    <!-- Testimonial stacked cards -->
+    <color name="card_soft_green">#F1FBF4</color>
+    <color name="card_soft_green_stroke">#CFEED9</color>
+
+    <!-- Red for logout button -->
+    <color name="red_500">#EF4444</color>
+
+    <!-- Additional colors -->
+    <color name="divider">#E5E7EB</color>
+    <color name="background">#F9FAFB</color>
+    <color name="primaryBlue">#2563EB</color>
+    <color name="textSecondary">#6B7280</color>
+</resources>

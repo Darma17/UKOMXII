@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#FAFAFA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Header card with title and meta -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="#FFFFFF"
+            android:elevation="3dp"
+            android:layout_marginBottom="12dp"
+            android:clipToPadding="false"
+            android:paddingTop="20dp"
+            android:paddingBottom="20dp"
+            android:layout_marginTop="4dp"
+            android:backgroundTintMode="src_over">
+
+            <TextView
+                android:id="@+id/tvJobTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/job_sample_title"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#111" />
+
+            <TextView
+                android:id="@+id/tvJobMeta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/sample_location"
+                android:textSize="14sp"
+                android:textColor="#666"
+                android:layout_marginTop="6dp" />
+
+        </LinearLayout>
+
+        <!-- Description card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="#FFFFFF"
+            android:elevation="2dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:id="@+id/tvDescriptionLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/job_description"
+                android:textStyle="bold"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/tvDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/data_not_available"
+                android:layout_marginTop="8dp"
+                android:textColor="#444" />
+        </LinearLayout>
+
+        <!-- Additional information card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="#FFFFFF"
+            android:elevation="2dp">
+
+            <TextView
+                android:id="@+id/tvAdditionalInfoLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/job_details"
+                android:textStyle="bold"
+                android:textSize="16sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingTop="10dp">
+
+                <TextView
+                    android:id="@+id/tvField"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/data_not_available"
+                    android:textColor="#444" />
+
+                <!-- Skills: changed to a vertical container to show each skill on its own line -->
+                <TextView
+                    android:id="@+id/tvSkillsLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/skills_required"
+                    android:textStyle="bold"
+                    android:layout_marginTop="10dp"
+                    android:textSize="14sp"
+                    android:textColor="#333" />
+
+                <LinearLayout
+                    android:id="@+id/skillsContainer"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginTop="6dp"
+                    android:paddingLeft="6dp"
+                    android:paddingRight="6dp" />
+
+                <TextView
+                    android:id="@+id/tvSchedule"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/data_not_available"
+                    android:layout_marginTop="12dp"
+                    android:textColor="#444" />
+
+                <!-- Jam kerja / work hours -->
+                <TextView
+                    android:id="@+id/tvWorkHoursLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/work_hours"
+                    android:textStyle="bold"
+                    android:layout_marginTop="10dp"
+                    android:textSize="14sp"
+                    android:textColor="#333" />
+
+                <TextView
+                    android:id="@+id/tvWorkHours"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/data_not_available"
+                    android:layout_marginTop="6dp"
+                    android:textColor="#444" />
+
+                <TextView
+                    android:id="@+id/tvPositions"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/data_not_available"
+                    android:layout_marginTop="12dp"
+                    android:textColor="#444" />
+
+            </LinearLayout>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

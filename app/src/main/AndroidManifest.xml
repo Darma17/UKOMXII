@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/logogawean"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/logogawean"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Gawean"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="31">
+        <activity
+            android:name=".auth.RegisterActivity"
+            android:exported="false" />
+        <activity
+            android:name=".company.CompanyMainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".auth.OtpActivity"
+            android:exported="false" />
+        <activity
+            android:name=".auth.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".user.UserMainActivity"
+            android:exported="true" />
+        <activity
+            android:name=".user.JobDetailActivity"
+            android:exported="false"
+            android:parentActivityName=".user.UserMainActivity" />
+
+        <!-- Company applicant detail activity -->
+        <activity
+            android:name=".company.CompanyApplicantDetailActivity"
+            android:exported="false"
+            android:parentActivityName=".company.CompanyMainActivity" />
+
+        <!-- Company job detail activity -->
+        <activity
+            android:name=".company.CompanyJobDetailActivity"
+            android:exported="false"
+            android:parentActivityName=".company.CompanyMainActivity" />
+
+        <!-- Fullscreen image viewer -->
+        <activity
+            android:name=".company.FullscreenImageActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AppCompat.NoActionBar" />
+
+        <!-- Forgot / Reset password activities -->
+        <activity
+            android:name=".auth.ForgotPasswordActivity"
+            android:exported="false"
+            android:parentActivityName=".auth.LoginActivity" />
+        <activity
+            android:name=".auth.VerifyResetOtpActivity"
+            android:exported="false"
+            android:parentActivityName=".auth.LoginActivity" />
+        <activity
+            android:name=".auth.ResetPasswordActivity"
+            android:exported="false"
+            android:parentActivityName=".auth.LoginActivity" />
+
+    </application>
+
+</manifest>

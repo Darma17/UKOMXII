@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="80dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Background circle -->
+    <path
+        android:pathData="M50,50m-45,0a45,45 0,1 1,90 0a45,45 0,1 1,-90 0"
+        android:fillColor="#2E7D32"/>
+
+    <!-- Briefcase body -->
+    <path
+        android:pathData="M25,40 L75,40 L75,70 C75,73 73,75 70,75 L30,75 C27,75 25,73 25,70 L25,40 Z"
+        android:fillColor="#FFFFFF"/>
+
+    <!-- Briefcase handle -->
+    <path
+        android:pathData="M38,40 L38,33 C38,30 40,28 43,28 L57,28 C60,28 62,30 62,33 L62,40"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:fillColor="#00000000"/>
+
+    <!-- Briefcase middle line -->
+    <path
+        android:pathData="M25,52 L75,52"
+        android:strokeColor="#2E7D32"
+        android:strokeWidth="3"/>
+
+    <!-- Briefcase lock -->
+    <path
+        android:pathData="M45,52 L45,58 L55,58 L55,52"
+        android:fillColor="#2E7D32"/>
+</vector>
+

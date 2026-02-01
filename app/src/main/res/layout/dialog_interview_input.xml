@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Jadwalkan Interview"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/etInterviewDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Tanggal (YYYY-MM-DD)" />
+
+    <EditText
+        android:id="@+id/etInterviewTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Waktu (HH:MM)" />
+
+    <EditText
+        android:id="@+id/etInterviewLink"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Link interview (https...)" />
+
+    <EditText
+        android:id="@+id/etInterviewMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Pesan (opsional)" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="12dp">
+
+        <Button
+            android:id="@+id/btnSendInterview"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Kirim" />
+
+        <Button
+            android:id="@+id/btnCancelInterview"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Batal"
+            android:layout_marginStart="8dp" />
+    </LinearLayout>
+
+</LinearLayout>

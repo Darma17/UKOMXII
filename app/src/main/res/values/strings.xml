@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App info -->
+    <string name="app_name">Gawean</string>
+
+    <!-- Generic actions -->
+    <string name="back">Kembali</string>
+    <string name="save_job">Simpan Lowongan</string>
+    <string name="apply_now">Lamar Sekarang</string>
+    <string name="register_now">Daftar Sekarang</string>
+
+    <!-- Company/job actions -->
+    <string name="action_view_details">View Details</string>
+    <string name="action_view_applicants">Lihat Pelamar</string>
+    <string name="action_view_workers">Melihat Pekerja</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+
+    <!-- Login / Auth -->
+    <string name="logo_gawean">Gawean</string>
+    <string name="welcome_text">Selamat Datang</string>
+    <string name="app_tagline">Temukan kandidat terbaik untuk pekerjaan Anda</string>
+    <string name="login_title">Masuk ke Akun</string>
+
+    <string name="label_email">Email</string>
+    <string name="email_icon">Ikon email</string>
+    <string name="hint_email">nama@email.com</string>
+
+    <string name="label_password">Kata Sandi</string>
+    <string name="password_icon">Ikon kata sandi</string>
+    <string name="hint_password">••••••••</string>
+    <string name="toggle_password">Tampilkan / Sembunyikan</string>
+
+    <string name="forgot_password">Lupa kata sandi?</string>
+    <string name="btn_login">Masuk</string>
+    <string name="or_divider">atau</string>
+    <string name="btn_google_login">Masuk dengan Google</string>
+    <string name="no_account">Belum punya akun?</string>
+
+    <!-- Buttons / actions used in company lists -->
+    <string name="label_location">Lokasi</string>
+    <string name="label_salary">Gaji</string>
+    <string name="label_vacancies">Lowongan</string>
+    <string name="label_applicants">Pelamar</string>
+
+    <!-- Placeholders / examples used in layouts -->
+    <string name="job_sample_title">Software Engineer</string>
+    <string name="job_type_remote">Remote</string>
+    <string name="sample_location">Jakarta</string>
+    <string name="sample_salary">Rp 12.000.000</string>
+
+    <!-- Content descriptions -->
+    <string name="content_desc_location">Ikon lokasi</string>
+    <string name="content_desc_salary">Ikon gaji</string>
+
+    <!-- Format strings to avoid concatenation in code -->
+    <string name="format_salary_month">%1$s / Bulan</string>
+    <string name="format_vacancies">%1$d Lowongan</string>
+    <string name="format_applicants">%1$d Pelamar</string>
+
+    <!-- Applicant detail labels -->
+    <string name="label_phone">Nomor Telepon</string>
+    <string name="label_address">Alamat</string>
+    <string name="label_portfolio">Portofolio</string>
+    <string name="label_certificates">Sertifikat</string>
+    <string name="label_cv">CV</string>
+    <string name="label_ijazah">Ijazah</string>
+    <string name="label_ktp">KTP</string>
+    <string name="text_portfolio_empty">Portofolio tidak ada</string>
+    <string name="text_certificates_empty">Sertifikat tidak ada</string>
+
+    <!-- OTP / verification strings -->
+    <string name="btn_back">Kembali</string>
+    <string name="otp_email_icon">Ikon email</string>
+    <string name="otp_title">Verifikasi Email</string>
+    <string name="otp_subtitle">Masukkan kode yang kami kirim ke email Anda</string>
+    <string name="otp_enter_code">Masukkan kode OTP</string>
+    <string name="otp_timer">Waktu tersisa: %1$s</string>
+    <string name="otp_timer_default">00:30</string>
+    <string name="otp_expired_warning">Kode OTP telah kadaluarsa. Silakan minta ulang.</string>
+    <string name="otp_verify">Verifikasi</string>
+    <string name="otp_not_received">Tidak menerima kode?</string>
+    <string name="otp_resend">Kirim ulang</string>
+
+    <!-- Dialogs / notices -->
+    <string name="apply_limit_title">Batas Lamaran Tercapai</string>
+    <string name="apply_limit_message">Anda telah mencapai batas lamaran untuk hari ini.</string>
+    <string name="understood">Mengerti</string>
+
+    <!-- Edit profile dialog -->
+    <string name="edit_profile">Edit Profil</string>
+    <string name="edit_foto_profile">Edit Foto Profil</string>
+
+    <!-- Generic placeholders -->
+    <string name="placeholder_email">nama@email.com</string>
+    <string name="placeholder_password">••••••••</string>
+    <string name="pick_image">Pilih Gambar</string>
+    <string name="edit_nama">Edit Nama</string>
+    <string name="edit_telepon">Edit Nomor Telepon</string>
+    <string name="edit_cv">Edit CV</string>
+    <string name="edit_ijazah">Edit Ijazah</string>
+    <string name="edit_ktp">Edit KTP</string>
+    <string name="edit_portfolio">Edit Portofolio</string>
+    <string name="hint_portfolio">Masukkan tautan portofolio (opsional)</string>
+    <string name="edit_sertifikat">Edit Sertifikat</string>
+    <string name="add_sertifikat">Tambahkan Sertifikat</string>
+
+    <!-- New / restored strings to fix resource linking -->
+    <string name="btn_cancel">Batal</string>
+    <string name="btn_save_profile">Simpan Profil</string>
+
+    <string name="missing_documents_title">Dokumen Tidak Lengkap</string>
+    <string name="missing_documents_message">Beberapa dokumen Anda belum dilampirkan. Lengkapi CV, Ijazah, atau KTP agar dapat melamar pekerjaan.</string>
+    <string name="missing_documents_sample">Contoh: CV, Ijazah, KTP</string>
+    <string name="btn_lengkapi_sekarang">Lengkapi Sekarang</string>
+    <string name="btn_batal">Batal</string>
+
+    <string name="dashboard">Dashboard</string>
+    <string name="company_name">Nama Perusahaan</string>
+    <string name="company_photo">Foto Perusahaan</string>
+    <string name="active_jobs">Lowongan Aktif</string>
+    <string name="total_applicants">Total Pelamar</string>
+    <string name="post_new_job">Pasang Lowongan Baru</string>
+    <string name="about_company">Tentang Perusahaan</string>
+    <string name="contact_information">Informasi Kontak</string>
+    <string name="profile_photo">Foto Profil</string>
+    <string name="label_info">Informasi</string>
+    <string name="label_bidang_usaha">Bidang Usaha</string>
+
+    <!-- Additional strings that were missing -->
+    <string name="label_tahun_berdiri">Tahun Berdiri</string>
+    <string name="company_year_default">—</string>
+
+    <string name="label_visi">Visi</string>
+    <string name="company_visi_default">Belum ada visi perusahaan</string>
+
+    <string name="label_misi">Misi</string>
+    <string name="company_misi_default">Belum ada misi perusahaan</string>
+
+    <string name="label_latar_belakang">Latar Belakang</string>
+    <string name="company_background_default">Belum ada latar belakang perusahaan</string>
+
+    <string name="logout">Keluar</string>
+    <string name="logging_out">Sedang keluar…</string>
+
+    <string name="greeting_default">Halo, Selamat Datang!</string>
+    <string name="greeting_subtitle">Temukan pekerjaan yang sesuai untuk Anda</string>
+
+    <string name="testimonial_image_1">Testimoni 1</string>
+    <string name="testimonial_image_2">Testimoni 2</string>
+    <string name="testimonial_image_3">Testimoni 3</string>
+
+    <string name="search_job_hint">Cari pekerjaan...</string>
+    <string name="filter_location_title">Lokasi</string>
+    <string name="filter_all">Semua</string>
+    <string name="filter_onsite">Onsite</string>
+    <string name="filter_remote">Remote</string>
+
+    <string name="job_description">Deskripsi Pekerjaan</string>
+    <string name="job_details">Detail Pekerjaan</string>
+    <string name="field">Bidang</string>
+    <string name="vacancy_count">Jumlah Lowongan</string>
+    <string name="work_schedule">Jadwal Kerja</string>
+    <string name="work_hours">Jam Kerja</string>
+    <string name="skills_required">Keahlian yang dibutuhkan</string>
+
+    <string name="my_job_title">Lowongan Saya</string>
+    <string name="tab_applied_jobs">Lamaran</string>
+    <string name="tab_favorite_jobs">Lowongan Favorit</string>
+    <string name="empty_jobs">Belum ada lowongan</string>
+    <string name="empty_applied_jobs">Belum ada pelamar</string>
+
+    <!-- Indonesian label for certificate (some layouts expect this key) -->
+    <string name="label_sertifikat">Sertifikat</string>
+
+    <string name="fullscreen_image">Lihat gambar</string>
+    <string name="close_image">Tutup</string>
+
+    <string name="status_label">Status</string>
+    <string name="cancel_application">Batalkan Lamaran</string>
+
+    <!-- Added strings for filter and buttons (fix linking errors) -->
+    <string name="filter_select_cities">Pilih kota</string>
+    <string name="btn_save">Simpan</string>
+    <string name="close_filter">Tutup Filter</string>
+    <string name="filter_reset">Atur Ulang</string>
+    <string name="filter_apply">Terapkan</string>
+
+    <string name="btn_processing">Loading...</string>
+    <string name="otp_fill_all">Isi kode otp dengan lengkap</string>
+    <string name="otp_verifying">Memverifikasi...</string>
+    <string name="logout_success">Logout Berhasil</string>
+    <string name="logout_failed">Logout Gagal</string>
+    <string name="salary_not_displayed">Gaji Tidak Ditampilkan</string>
+    <string name="status_pending">Pending</string>
+    <string name="status_rejected">Ditolak</string>
+    <string name="status_accepted">Diterima</string>
+
+    <string name="data_not_available">-</string>
+    <string name="no_description">Tidak ada deskripsi</string>
+    <string name="greeting_with_name">Halo, Selamat Datang</string>
+    <string name="filter_selected_count">0</string>
+    <string name="applying">Sudah Dilamar</string>
+    <string name="apply_success">Berhasil Dilamar</string>
+    <string name="apply_failed">Gagal Dilamar</string>
+    <string name="already_applied">Sudah Dilamar</string>
+    <string name="vacancy_format">0</string>
+
+    <string name="tab_description">Deskripsi Pekerjaan</string>
+    <string name="tab_company">Deskripsi Perusahaan</string>
+    <string name="job_type_location">Tipe</string>
+    <string name="salary_format">Rp. </string>
+    <string name="cancel_confirm_title">Batal Lamaran</string>
+    <string name="cancel_confirm_message">Anda Yakin ingin Membatalkan Lamaran pekerjaan ini?</string>
+    <string name="yes">Iya</string>
+    <string name="cancel">Batal</string>
+    <string name="cancel_failed">Gagal Membatalkan</string>
+    <string name="cancel_success">Berhasil Membatalkan</string>
+    <string name="empty_favorite_jobs">Anda belum memiliki pekerjaan favorite</string>
+    <string name="logout_confirm_title">Logout</string>
+    <string name="logout_confirm_message">Anda yakin ingin logout?</string>
+
+    <!-- Added formatting strings for CompanyJobDetailActivity -->
+    <string name="format_job_meta">%1$s • %2$s • %3$s</string>
+    <string name="format_field">Bidang: %1$s</string>
+    <string name="format_skills">Skill: %1$s</string>
+    <string name="format_schedule">Jadwal Kerja: %1$s</string>
+    <string name="format_positions">Jumlah Lowongan: %1$d</string>
+    <string name="accept_offer">Terima</string>
+    <string name="reject_offer">Tolak</string>
+    <string name="accept_confirm_title">Terima Pekerjaan</string>
+    <string name="accept_confirm_message">Setelah anda terima otomatis lowongan lainnya yang anda lamar akan tercancel</string>
+
+    <!-- Added missing reject confirmation strings -->
+    <string name="reject_confirm_title">Tolak Penawaran</string>
+    <string name="reject_confirm_message">Anda yakin ingin menolak penawaran ini?</string>
+    <string name="status_confirm_accepted">Confirm_Accepted</string>
+
+</resources>
